@@ -94,7 +94,7 @@ body{
 <body>
 
 <div class="header">
-    <h1>🚀 DevOps Academy</h1>
+    <h1>Madhu Kiran DevOps Academy</h1>
     <p>Master DevOps Tools with Professional Training</p>
 </div>
 
