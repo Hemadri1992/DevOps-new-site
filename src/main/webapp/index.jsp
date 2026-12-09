@@ -69,18 +69,18 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background: #f2f5f9;
+    background: #172b4d;
 }
 
 header {
     background: #172b4d;
-    color: white;
+    color: dark navy;
     text-align: center;
     padding: 40px;
 }
 
 header h2 {
-    color: #00d9a0;
+    color: #172b4d;
 }
 
 .courses {
@@ -91,14 +91,14 @@ header h2 {
 }
 
 .course {
-    background: white;
+    background: dark navy;
     padding: 25px;
     border-radius: 12px;
     box-shadow: 0 3px 10px #cccccc;
 }
 
 .course h3 {
-    color: #007bff;
+    color: #172b4d;
 }
 
 footer {
