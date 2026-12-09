@@ -1,115 +1,109 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DEVOPS Fire</title>
-
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    overflow: hidden;
-    background: radial-gradient(
-        circle at center,
-        #581000,
-        #1a0500 55%,
-        #000 100%
-    );
-}
-
-/* Animated fire background */
-.fire {
-    position: absolute;
-    inset: 0;
-    background:
-        radial-gradient(ellipse at 50% 100%,
-        #ff4500 0%, transparent 45%),
-        radial-gradient(ellipse at 20% 100%,
-        #ff8c00 0%, transparent 35%),
-        radial-gradient(ellipse at 80% 100%,
-        #ff2200 0%, transparent 40%);
-    animation: fireGlow 2s infinite alternate;
-}
-
-@keyframes fireGlow {
-    from {
-        filter: brightness(0.8);
-        transform: scale(1);
-    }
-    to {
-        filter: brightness(1.6);
-        transform: scale(1.08);
-    }
-}
-
-/* DEVOPS heading */
-h1 {
-    position: relative;
-    z-index: 2;
-    font-family: Arial, sans-serif;
-    font-size: clamp(55px, 12vw, 130px);
-    font-weight: 900;
-    letter-spacing: 12px;
-    text-transform: uppercase;
-
-    background: linear-gradient(
-        180deg,
-        #fff7b0,
-        #ffae00,
-        #ff4500,
-        #b30000
-    );
-
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-
-    filter: drop-shadow(0 0 15px #ff4500)
-            drop-shadow(0 0 35px #ff2200);
-
-    animation: flicker 1.5s infinite alternate;
-}
-
-@keyframes flicker {
-    0% {
-        filter: drop-shadow(0 0 10px #ff4500);
-    }
-    100% {
-        filter: drop-shadow(0 0 30px #ffae00)
-                drop-shadow(0 0 60px #ff2200);
-    }
-}
-
-.subtitle {
-    position: absolute;
-    top: 62%;
-    z-index: 2;
-    color: #ffcc99;
-    font-family: Arial, sans-serif;
-    letter-spacing: 6px;
-    font-size: 14px;
-}
-</style>
+    <title>My DevOps Academy</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<div class="fire"></div>
+<header>
+    <h1>My DevOps Academy</h1>
+    <h2>Welcome to DevOps Learning</h2>
+    <p>Created by: Your Name</p>
+</header>
 
-<h1>Hemadri devsecops</h1>
+<section>
+    <h2>Our DevOps Courses</h2>
 
-<div class="subtitle">
-    AUTOMATE • DEPLOY • INNOVATE
-</div>
+    <div class="courses">
+        <div class="course">
+            <h3>Linux</h3>
+            <p>Learn Linux commands and administration.</p>
+        </div>
+
+        <div class="course">
+            <h3>Git & GitHub</h3>
+            <p>Learn version control and source code management.</p>
+        </div>
+
+        <div class="course">
+            <h3>Maven</h3>
+            <p>Learn Java project build automation.</p>
+        </div>
+
+        <div class="course">
+            <h3>Jenkins</h3>
+            <p>Learn CI/CD and pipeline automation.</p>
+        </div>
+
+        <div class="course">
+            <h3>Docker</h3>
+            <p>Learn containerization and images.</p>
+        </div>
+
+        <div class="course">
+            <h3>Kubernetes</h3>
+            <p>Learn container orchestration.</p>
+        </div>
+
+        <div class="course">
+            <h3>AWS</h3>
+            <p>Learn cloud infrastructure.</p>
+        </div>
+
+        <div class="course">
+            <h3>Terraform</h3>
+            <p>Learn Infrastructure as Code.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>My DevOps Academy | Learn and Practice DevOps</p>
+</footer>
 
 </body>
 </html>
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f5f9;
+}
+
+header {
+    background: #172b4d;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+header h2 {
+    color: #00d9a0;
+}
+
+.courses {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 30px;
+}
+
+.course {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #cccccc;
+}
+
+.course h3 {
+    color: #007bff;
+}
+
+footer {
+    background: #172b4d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
