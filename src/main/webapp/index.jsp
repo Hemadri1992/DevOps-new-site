@@ -66,44 +66,56 @@
 </body>
 </html>
 
+
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background: #172b4d;
+    background: linear-gradient(135deg, #dbeafe, #ede9fe, #cffafe);
 }
 
 header {
-    background: #172b4d;
-    color: dark navy;
+    background: linear-gradient(90deg, #101d36, #263f70);
+    color: white;
     text-align: center;
-    padding: 40px;
+    padding: 45px;
 }
 
 header h2 {
-    color: #172b4d;
+    color: #54e0b0;
 }
 
 .courses {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 20px;
-    padding: 30px;
+    gap: 25px;
+    padding: 35px;
 }
 
 .course {
-    background: dark navy;
-    padding: 25px;
-    border-radius: 12px;
-    box-shadow: 0 3px 10px #cccccc;
+    background: white;
+    padding: 28px;
+    border-radius: 18px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+    border-left: 6px solid #3378c9;
+    transition: transform 0.3s;
+}
+
+.course:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
 }
 
 .course h3 {
-    color: #172b4d;
+    color: #263f70;
+}
+
+.course p {
+    color: #555;
 }
 
 footer {
-    background: #172b4d;
-    color: dark navy;
+    background: #101d36;
+    color: white;
     text-align: center;
-    padding: 20px;
+    padding: 22px;
 }
