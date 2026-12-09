@@ -1,121 +1,136 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My DevOps Academy</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DevOps Academy</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#0f172a,#1e293b,#2563eb);
+    min-height:100vh;
+    padding:40px;
+    color:white;
+}
+
+.header{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.header h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+.header p{
+    color:#dbeafe;
+    font-size:1.1rem;
+}
+
+.course-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.course-card{
+    padding:25px;
+    border-radius:20px;
+    color:white;
+    box-shadow:0 10px 25px rgba(0,0,0,0.25);
+    transition:all 0.3s ease;
+    cursor:pointer;
+}
+
+.course-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 35px rgba(0,0,0,0.35);
+}
+
+.course-card h3{
+    margin-bottom:15px;
+    font-size:1.5rem;
+}
+
+.course-card p{
+    line-height:1.6;
+}
+
+/* Colorful Cards */
+.jenkins{
+    background:linear-gradient(135deg,#ef4444,#dc2626);
+}
+
+.docker{
+    background:linear-gradient(135deg,#06b6d4,#2563eb);
+}
+
+.kubernetes{
+    background:linear-gradient(135deg,#3b82f6,#6366f1);
+}
+
+.aws{
+    background:linear-gradient(135deg,#f59e0b,#ea580c);
+}
+
+.terraform{
+    background:linear-gradient(135deg,#8b5cf6,#7c3aed);
+}
+
+.git{
+    background:linear-gradient(135deg,#10b981,#059669);
+}
+</style>
 </head>
+
 <body>
 
-<header>
-    <h1>My DevOps Academy</h1>
-    <h2>Welcome to DevOps Learning</h2>
-    <p>Created by: Your Name</p>
-</header>
+<div class="header">
+    <h1>🚀 DevOps Academy</h1>
+    <p>Master DevOps Tools with Professional Training</p>
+</div>
 
-<section>
-    <h2>Our DevOps Courses</h2>
+<div class="course-container">
 
-    <div class="courses">
-        <div class="course">
-            <h3>Linux</h3>
-            <p>Learn Linux commands and administration.</p>
-        </div>
-
-        <div class="course">
-            <h3>Git & GitHub</h3>
-            <p>Learn version control and source code management.</p>
-        </div>
-
-        <div class="course">
-            <h3>Maven</h3>
-            <p>Learn Java project build automation.</p>
-        </div>
-
-        <div class="course">
-            <h3>Jenkins</h3>
-            <p>Learn CI/CD and pipeline automation.</p>
-        </div>
-
-        <div class="course">
-            <h3>Docker</h3>
-            <p>Learn containerization and images.</p>
-        </div>
-
-        <div class="course">
-            <h3>Kubernetes</h3>
-            <p>Learn container orchestration.</p>
-        </div>
-
-        <div class="course">
-            <h3>AWS</h3>
-            <p>Learn cloud infrastructure.</p>
-        </div>
-
-        <div class="course">
-            <h3>Terraform</h3>
-            <p>Learn Infrastructure as Code.</p>
-        </div>
+    <div class="course-card jenkins">
+        <h3>Jenkins</h3>
+        <p>Learn CI/CD pipelines, automation, builds, and deployments.</p>
     </div>
-</section>
 
-<footer>
-    <p>My DevOps Academy | Learn and Practice DevOps</p>
-</footer>
+    <div class="course-card docker">
+        <h3>Docker</h3>
+        <p>Containerize applications and manage Docker environments.</p>
+    </div>
+
+    <div class="course-card kubernetes">
+        <h3>Kubernetes</h3>
+        <p>Deploy, scale and manage containerized applications.</p>
+    </div>
+
+    <div class="course-card aws">
+        <h3>AWS DevOps</h3>
+        <p>Build cloud-native applications using AWS services.</p>
+    </div>
+
+    <div class="course-card terraform">
+        <h3>Terraform</h3>
+        <p>Infrastructure as Code for automated cloud provisioning.</p>
+    </div>
+
+    <div class="course-card git">
+        <h3>Git & GitHub</h3>
+        <p>Version control, branching strategies and collaboration.</p>
+    </div>
+
+</div>
 
 </body>
 </html>
-
-
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #dbeafe, #ede9fe, #cffafe);
-}
-
-header {
-    background: linear-gradient(90deg, #101d36, #263f70);
-    color: white;
-    text-align: center;
-    padding: 45px;
-}
-
-header h2 {
-    color: #54e0b0;
-}
-
-.courses {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 25px;
-    padding: 35px;
-}
-
-.course {
-    background: white;
-    padding: 28px;
-    border-radius: 18px;
-    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
-    border-left: 6px solid #3378c9;
-    transition: transform 0.3s;
-}
-
-.course:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
-}
-
-.course h3 {
-    color: #263f70;
-}
-
-.course p {
-    color: #555;
-}
-
-footer {
-    background: #101d36;
-    color: white;
-    text-align: center;
-    padding: 22px;
-}
