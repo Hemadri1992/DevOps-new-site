@@ -103,7 +103,7 @@ header h2 {
 
 footer {
     background: #172b4d;
-    color: white;
+    color: dark navy;
     text-align: center;
     padding: 20px;
 }
