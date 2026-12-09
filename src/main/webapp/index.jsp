@@ -354,133 +354,133 @@ footer {
         type="text"
         id="searchInput"
         class="search-box"
-        placeholder="🔍 Search DevOps Courses..."
+        placeholder=" Search DevOps Courses..."
         oninput="searchCourses()"
     >
 
     <div class="course-container">
 
         <div class="course-card jenkins">
-            <div class="course-icon">⚙️</div>
+            <div class="course-icon"></div>
             <h3>Jenkins</h3>
             <p>Learn CI/CD pipelines, automation, builds and deployments.</p>
             <button onclick="showCourse('Jenkins')">Learn More →</button>
         </div>
 
         <div class="course-card docker">
-            <div class="course-icon">🐳</div>
+            <div class="course-icon"></div>
             <h3>Docker</h3>
             <p>Containerize applications and manage Docker environments.</p>
             <button onclick="showCourse('Docker')">Learn More →</button>
         </div>
 
         <div class="course-card kubernetes">
-            <div class="course-icon">☸️</div>
+            <div class="course-icon"></div>
             <h3>Kubernetes</h3>
             <p>Deploy, scale and manage containerized applications.</p>
             <button onclick="showCourse('Kubernetes')">Learn More →</button>
         </div>
 
         <div class="course-card aws">
-            <div class="course-icon">☁️</div>
+            <div class="course-icon"></div>
             <h3>AWS DevOps</h3>
             <p>Build cloud-native applications using AWS services.</p>
             <button onclick="showCourse('AWS DevOps')">Learn More →</button>
         </div>
 
         <div class="course-card terraform">
-            <div class="course-icon">🏗️</div>
+            <div class="course-icon"></div>
             <h3>Terraform</h3>
             <p>Infrastructure as Code for automated cloud provisioning.</p>
             <button onclick="showCourse('Terraform')">Learn More →</button>
         </div>
 
         <div class="course-card git">
-            <div class="course-icon">🔀</div>
+            <div class="course-icon"></div>
             <h3>Git & GitHub</h3>
             <p>Version control, branching and collaboration.</p>
             <button onclick="showCourse('Git & GitHub')">Learn More →</button>
         </div>
 
         <div class="course-card ansible">
-            <div class="course-icon">🤖</div>
+            <div class="course-icon"></div>
             <h3>Ansible</h3>
             <p>Automate configuration management and deployments.</p>
             <button onclick="showCourse('Ansible')">Learn More →</button>
         </div>
 
         <div class="course-card linux">
-            <div class="course-icon">🐧</div>
+            <div class="course-icon"></div>
             <h3>Linux Administration</h3>
             <p>Master Linux commands, users and troubleshooting.</p>
             <button onclick="showCourse('Linux Administration')">Learn More →</button>
         </div>
 
         <div class="course-card maven">
-            <div class="course-icon">📦</div>
+            <div class="course-icon"></div>
             <h3>Maven</h3>
             <p>Build automation and dependency management.</p>
             <button onclick="showCourse('Maven')">Learn More →</button>
         </div>
 
         <div class="course-card sonar">
-            <div class="course-icon">🔍</div>
+            <div class="course-icon"></div>
             <h3>SonarQube</h3>
             <p>Code quality analysis and security scanning.</p>
             <button onclick="showCourse('SonarQube')">Learn More →</button>
         </div>
 
         <div class="course-card nexus">
-            <div class="course-icon">🗄️</div>
+            <div class="course-icon"></div>
             <h3>Nexus Repository</h3>
             <p>Manage artifacts and package repositories.</p>
             <button onclick="showCourse('Nexus Repository')">Learn More →</button>
         </div>
 
         <div class="course-card gitlab">
-            <div class="course-icon">🦊</div>
+            <div class="course-icon"></div>
             <h3>GitLab CI/CD</h3>
             <p>Create automated DevOps pipelines using GitLab.</p>
             <button onclick="showCourse('GitLab CI/CD')">Learn More →</button>
         </div>
 
         <div class="course-card azure">
-            <div class="course-icon">🌐</div>
+            <div class="course-icon"></div>
             <h3>Azure DevOps</h3>
             <p>Boards, Repos, Pipelines and cloud deployments.</p>
             <button onclick="showCourse('Azure DevOps')">Learn More →</button>
         </div>
 
         <div class="course-card python">
-            <div class="course-icon">🐍</div>
+            <div class="course-icon"></div>
             <h3>Python for DevOps</h3>
             <p>Automate infrastructure and daily DevOps tasks.</p>
             <button onclick="showCourse('Python for DevOps')">Learn More →</button>
         </div>
 
         <div class="course-card monitoring">
-            <div class="course-icon">📊</div>
+            <div class="course-icon"></div>
             <h3>Prometheus & Grafana</h3>
             <p>Monitoring, metrics collection and visualization.</p>
             <button onclick="showCourse('Prometheus & Grafana')">Learn More →</button>
         </div>
 
         <div class="course-card elk">
-            <div class="course-icon">📈</div>
+            <div class="course-icon"></div>
             <h3>ELK Stack</h3>
             <p>Centralized logging with Elasticsearch, Logstash and Kibana.</p>
             <button onclick="showCourse('ELK Stack')">Learn More →</button>
         </div>
 
         <div class="course-card security">
-            <div class="course-icon">🔐</div>
+            <div class="course-icon"></div>
             <h3>DevSecOps</h3>
             <p>Integrate security into CI/CD pipelines.</p>
             <button onclick="showCourse('DevSecOps')">Learn More →</button>
         </div>
 
         <div class="course-card openshift">
-            <div class="course-icon">🚀</div>
+            <div class="course-icon"></div>
             <h3>OpenShift</h3>
             <p>Enterprise Kubernetes platform management.</p>
             <button onclick="showCourse('OpenShift')">Learn More →</button>
