@@ -314,7 +314,7 @@ footer {
 <!-- Navigation -->
 
 <nav class="navbar">
-    <div class="logo">🚀 Madhu Kiran Academy</div>
+    <div class="logo"> Madhu Kiran Academy</div>
 
     <div>
         <a href="#home">Home</a>
