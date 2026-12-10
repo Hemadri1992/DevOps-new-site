@@ -328,7 +328,7 @@ footer {
 
 <header class="header" id="home">
 
-    <h1>Welcome to Madhu Kiran DevOps Academy</h1>
+    <h1>Madhu Kiran DevOps Academy</h1>
 
     <p>Learn DevOps Tools | Real-Time Projects | Professional Training</p>
 
